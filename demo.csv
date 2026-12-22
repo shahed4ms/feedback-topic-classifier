@@ -1,0 +1,5 @@
+label,message
+billing,invoice payment failed
+billing,refund card payment
+delivery,parcel delivery delayed
+delivery,tracking parcel missing
